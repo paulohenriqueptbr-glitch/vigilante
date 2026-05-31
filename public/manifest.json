@@ -1,0 +1,10 @@
+{
+  "name": "Vigilante Receipts",
+  "short_name": "Recibos",
+  "description": "Aplicativo para cadastro de clientes e geração de recibos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#1d4ed8",
+  "icons": []
+}

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-slate-900 antialiased;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(14, 116, 144, 0.12), transparent 35%),
+    radial-gradient(circle at 85% 0%, rgba(217, 119, 6, 0.12), transparent 40%),
+    linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+* {
+  @apply border-slate-200;
+}
